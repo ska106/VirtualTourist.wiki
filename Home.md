@@ -3,7 +3,8 @@
 This app downloads and stores images from [Flickr](http://www.flickr.com). The app allows users to drop pins on a map, as if they were stops on a tour. Users will then be able to download pictures for the location and persist both the pictures, and the association of the pictures with the pin.
 
 ## Tools used : 
- * xCode (v8.1) : to Compile iOS Swift 3.0 code 
+ * xCode (v8.1) : to Compile iOS Swift 3.0 code
+ * Core Data persistence
  * Postman : to test all REST API call
  * Github : Source Version Control
 
