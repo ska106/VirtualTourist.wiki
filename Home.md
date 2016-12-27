@@ -15,5 +15,6 @@ This app downloads and stores images from [Flickr](http://www.flickr.com). The a
  * Use Core Location and the MapKit framework to display annotated pins on a map.
 
 ## Entity-Relationship Diagram : 
+[[images/VT_ER.png]]
 
 ## Screen Shots
