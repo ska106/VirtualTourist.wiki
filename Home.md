@@ -14,6 +14,6 @@ This app downloads and stores images from [Flickr](http://www.flickr.com). The a
  * Creating responsive UI.
  * Use Core Location and the MapKit framework to display annotated pins on a map.
 
-## Sequence Diagram : 
+## Entity-Relationship Diagram : 
 
 ## Screen Shots
