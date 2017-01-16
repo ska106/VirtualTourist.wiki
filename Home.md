@@ -18,3 +18,21 @@ This app downloads and stores images from [Flickr](http://www.flickr.com). The a
 [[images/VT_ER.png]]
 
 ## Screen Shots
+<table border="0">
+<tr>
+  <td><b>Dropping a Pin</b><br/>
+      <img src="/ska106/VirtualTourist/wiki/images/00-VT.png" />
+  
+ <td><b>First Page</b><br/>
+      <img src="/ska106/VirtualTourist/wiki/images/01-VT.png" />
+  </td>
+</tr>
+<tr>
+  <td><b>Album View</b><br/>
+      <img src="/ska106/VirtualTourist/wiki/images/02-VT.png" />
+  
+ <td><b>Post Info - URL</b><br/>
+      <img src="/ska106/OnTheMap/wiki/images/OTM_InfoPost2.png" />
+  </td>
+</tr>
+</table>
