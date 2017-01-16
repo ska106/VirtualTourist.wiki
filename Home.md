@@ -31,8 +31,16 @@ This app downloads and stores images from [Flickr](http://www.flickr.com). The a
   <td><b>Album View</b><br/>
       <img src="/ska106/VirtualTourist/wiki/images/02-VT.png" />
   
- <td><b>Post Info - URL</b><br/>
-      <img src="/ska106/OnTheMap/wiki/images/OTM_InfoPost2.png" />
+ <td><b>Album View - Select images</b><br/>
+      <img src="/ska106/VirtualTourist/wiki/images/03-VT.png" />
+  </td>
+</tr>
+<tr>
+  <td><b>Album View - Remove images </b><br/>
+      <img src="/ska106/VirtualTourist/wiki/images/04-VT.png" />
+  
+ <td><b>Album View - Get new images</b><br/>
+      <img src="/ska106/VirtualTourist/wiki/images/05-VT.png" />
   </td>
 </tr>
 </table>
